@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html style="" class=" js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths"><link type="text/css" id="dark-mode" rel="stylesheet" href=""><style type="text/css" id="dark-mode-custom-style"></style><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Tutorías Estudiantiles - DOP</title>
+
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/css.css" rel="stylesheet">
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/jquery"></script>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/modernizr"></script>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/bootstrap"></script>
+
+    <style></style>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/jquery.unobtrusive-ajax.min.js"></script>
+    
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/jquery-ui-1.14.1.min.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/bootstrap.bundle.min.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/choices.min.js"></script>
+
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/icons.css" rel="stylesheet">
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/bootstrap.css" rel="stylesheet">
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/choices.min.css" rel="stylesheet">
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/site.css" rel="stylesheet">
+</head>
+<body>
+    <!--<div id="main" class="container body-content">-->
+    <!--Navegacion-->
+    <nav id="navHeader" class="navbar-expand-lg bg-body-tertiary">
+    <div class="Cabeceraheader">
+        <div class="container-fluid">
+            <!-- Logo TEC -->
+            <div class="PosicionImgHeaderInterno">
+                <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/logotec_blanco.png" alt="">
+            </div>
+
+            <div class="PosicionMenu">
+                <div class="navbar">
+                    <button style="margin-top:5px;background-color:white;margin-right:10px" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <button class="btn dropdown-toggle d-lg-none" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="margin-top: 0.5em; border: none">
+                        <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png" class="ImagenUsuario">
+                    </button>
+                    <ul class="dropdown-menu" id="CerrarSesionToggle" style="z-index: 1001;">
+                        <li align="center" class="well">
+                            <a class="dropdown-item" id="aPerfil" href="#"><img class="img-responsive" style="padding:2%;" src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png"></a>
+                            <label class="NombreUsuario text-break"></label>
+                            <a href="javascript:void(0)" class="btn btn-sm btn-default btn_Perfil" onclick="event.preventDefault();"><span class="glyphicon glyphicon-log-out"></span> Cerrar sesión</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="navbar-nav navbar-right" role="navigation">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent" style="position: relative; z-index: 1000">
+                        <!-- Menu Up -->
+<ul class="nav navbar-nav"><li class="menu-item dropdown"><a href="../../seguimiento/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm" role="button" aria-expanded="false">Seguimiento</a></li><li class="menu-item dropdown"><a href="#" class="" data-bs-toggle="dropdown" role="button" aria-expanded="false">Consultas</a><ul class="dropdown-menu" role="menu"><li class="" id="limenu-01"><a href="../cantidad/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm">Cantidad tutorías</a></li><li class="" id="limenu-01"><a href="../detalle/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm">Detalle tutoría</a></li><li class="" id="limenu-01"><a href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm">Matrícula estudiante</a></li></ul></li></ul>
+                    </div>
+                    <div class="dropdown">
+                        <button class="btn dropdown-toggle d-none d-lg-block" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="margin-top: -0.20em; border: none">
+                            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png" class="ImagenUsuario">
+                        </button>
+                        <ul class="dropdown-menu" id="CerrarSesion">
+                            <li align="center" class="well">
+                                <a class="dropdown-item" id="aPerfil" href="#"><img class="img-responsive" style="padding:2%;" src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png"></a>
+                                <label class="NombreUsuario text-break"></label>
+                                <a href="javascript:void(0)" class="btn btn-sm btn-default btn_Perfil" onclick="event.preventDefault();"><span class="glyphicon glyphicon-log-out"></span> Cerrar sesión</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="CabeceraSistema">
+        
+        <a href="../../dashboard/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm" style="text-decoration: none; margin-top: 10px; color: #005085; font-weight: bold; font-size: 20px; margin-left: -5%;"> Sistema de Tutorías Estudiantiles - DOP</a>
+    </div>
+    <!-- Fin container de navegación -->
+</nav>
+    <!-- Fin Navegacion-->
+    <div id="main" class="container body-content">
+        <!--Cuerpo de Aplicacion-->
+        
+
+
+
+<div class="container-fluid">
+    <div class="row" style="text-align:center">
+        <div class="col-md">
+            <h2>Consulta de la matrícula de una persona estudiante en un periodo</h2>
+        </div>
+        <br>
+    </div>
+    <div class="row g-2">
+        <div class="col-md-6">
+            <div>
+                <label for="ddlPeriodo" class="form-label">Periodo:</label>
+                <div class="choices" data-type="select-one" tabindex="0" role="combobox" aria-autocomplete="list" aria-haspopup="true" aria-expanded="false"><div class="choices__inner"><select class="form-select choices__input" id="ddlPeriodo" title="Seleccione un periodo" name="ddlPeriodo" aria-label="Seleccione el periodo lectivo al que pertenece el registro de la tutoría" required="" hidden="" tabindex="-1" data-choice="active"> <option value="21">1 S 2026</option><option value="20">2 S 2025</option><option value="19">1 S 2025</option><option value="18">2 S 2024</option><option value="17">1 S 2024</option><option value="16">2 S 2023</option><option value="15">1 S 2023</option><option value="13">2 S 2022</option><option value="12">1 S 2022</option><option value="11">2 S 2021</option><option value="10">1 S 2021</option><option value="9">1 S 2020</option><option value="7">2 S 2019</option><option value="5">1 S 2019</option><option value="3">2 S 2018</option><option value="1">1 S 2018</option></select><div class="choices__list choices__list--single" role="listbox"><div class="choices__item choices__placeholder choices__item--selectable" data-item="" data-id="0" data-value="" aria-selected="true" role="option" data-placeholder="" data-deletable="">Seleccione un elemento<button type="button" class="choices__button" aria-label="Remove item: " data-button="">Remove item</button></div></div></div><div class="choices__list choices__list--dropdown" aria-expanded="false"><input type="search" class="choices__input choices__input--cloned" autocomplete="off" autocapitalize="off" spellcheck="false" aria-autocomplete="list" aria-label="Seleccione un elemento" placeholder=""><div class="choices__list" role="listbox"><div id="choices--ddlPeriodo-item-choice-1" class="choices__item choices__item--choice choices__item--selectable is-highlighted" role="option" data-choice="" data-id="1" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="" aria-selected="true">1 S 2026</div><div id="choices--ddlPeriodo-item-choice-2" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="2" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">2 S 2025</div><div id="choices--ddlPeriodo-item-choice-3" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="3" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2025</div><div id="choices--ddlPeriodo-item-choice-4" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="4" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">2 S 2024</div><div id="choices--ddlPeriodo-item-choice-5" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="5" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2024</div><div id="choices--ddlPeriodo-item-choice-6" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="6" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">2 S 2023</div><div id="choices--ddlPeriodo-item-choice-7" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="7" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2023</div><div id="choices--ddlPeriodo-item-choice-8" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="8" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">2 S 2022</div><div id="choices--ddlPeriodo-item-choice-9" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="9" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2022</div><div id="choices--ddlPeriodo-item-choice-10" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="10" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">2 S 2021</div><div id="choices--ddlPeriodo-item-choice-11" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="11" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2021</div><div id="choices--ddlPeriodo-item-choice-12" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="12" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2020</div><div id="choices--ddlPeriodo-item-choice-13" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="13" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">2 S 2019</div><div id="choices--ddlPeriodo-item-choice-14" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="14" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2019</div><div id="choices--ddlPeriodo-item-choice-15" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="15" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">2 S 2018</div><div id="choices--ddlPeriodo-item-choice-16" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="16" data-value="" data-select-text="Presione para seleccionar" data-choice-selectable="">1 S 2018</div></div></div></div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="row g-2 align-items-center">
+        <div class="col-md-12">
+            <label class="form-label">Búsqueda en el DAR:</label>
+        </div>
+        <div class="col-md-2">
+            <input id="txtCarne" type="text" class="form-control" placeholder="Digite el # de carné" aria-label="Número de carné de la persona estudiante a buscar en el DAR">
+        </div>
+        <div class="col-md-4">
+            <input id="txtNombre" type="text" class="form-control" placeholder="Digite el nombre" aria-label="Nombre de la persona estudiante a buscar en el DAR">
+        </div>
+        <div class="col-auto">
+            <button id="btnBuscarEstudiante" type="button" class="btn btn-primary btn-primary-TEC">
+                Buscar
+            </button>
+            <button id="btnReiniciarEstudiante" type="button" class="btn btn-primary btn-primary-TEC">
+                Reiniciar
+            </button>
+        </div>
+    </div>
+    <br>
+    <div class="row g-2">
+        <div class="col-md-6">
+            <div>
+                <label for="ddlEstudiante" class="form-label">Estudiante:</label>
+                <div class="choices" data-type="select-one" tabindex="0" role="combobox" aria-autocomplete="list" aria-haspopup="true" aria-expanded="false"><div class="choices__inner"><select class="form-select choices__input" id="ddlEstudiante" placeholder="Seleccione la persona estudiante" name="ddlEstudiante" aria-label="Seleccione la persona estudiante a registrar" hidden="" tabindex="-1" data-choice="active"> </select><div class="choices__list choices__list--single" role="listbox"><div class="choices__item choices__placeholder choices__item--selectable" data-item="" data-id="0" data-value="" aria-selected="true" role="option" data-placeholder="" data-deletable="">Seleccione un elemento<button type="button" class="choices__button" aria-label="Remove item: " data-button="">Remove item</button></div></div></div><div class="choices__list choices__list--dropdown" aria-expanded="false"><input type="search" class="choices__input choices__input--cloned" autocomplete="off" autocapitalize="off" spellcheck="false" aria-autocomplete="list" aria-label="Seleccione un elemento" placeholder=""><div class="choices__list" role="listbox"><div class="choices__item choices__item--choice choices__notice has-no-choices">No existen elementos</div></div></div></div>
+            </div>
+        </div>
+        
+    </div>
+    <br>
+    <div class="row g-2">
+        <br>
+        <div class="col-md">
+            <div class="botonera">
+                <button id="btnBuscar" type="button" class="btn btn-primary btn-primary-TEC">
+                    Buscar
+                </button>
+                
+            </div>
+        </div>
+        <br>
+    </div>
+
+    <div class="col-md-12">
+        <div id="scroll-wrap">
+            <div class="table-responsive" style="overflow-y:hidden">
+                <div class="bootstrap-table bootstrap5">
+      <div class="fixed-table-toolbar"><div class="bs-bars float-left"></div><div class="columns columns-right btn-group float-right"><button class="btn btn-secondary" type="button" name="toggle" aria-label="Mostrar vista en tarjetas" title="Mostrar vista en tarjetas"><i class="bi bi-toggle-off"></i> </button><div class="keep-open btn-group">
+            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-label="Columnas" title="Columnas">
+            <i class="bi bi-list-ul"></i>
+            
+            <span class="caret"></span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-end"><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Carnet" value="0" checked="checked"> <span>Carnet</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Codigo" value="1" checked="checked"> <span>Código materia</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Materia" value="2" checked="checked"> <span>Materia</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Estado" value="3" checked="checked"> <span>Código estado</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Rn" value="4" checked="checked"> <span>Rn</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="NumeroGrupo" value="5" checked="checked"> <span>Grupo</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Sede" value="6" checked="checked"> <span>Campus o centro</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Profesor" value="7" checked="checked"> <span>Profesor(a)</span></label><label class="dropdown-item dropdown-item-marker"><input type="checkbox" data-field="Periodo" value="8" checked="checked"> <span>Periodo</span></label></div></div>
+                <div class="export btn-group">
+                <button class="btn btn-secondary dropdown-toggle" aria-label="Exportar" data-bs-toggle="dropdown" type="button" title="Exportar">
+                <i class="bi bi-download"></i>
+                
+                <span class="caret"></span>
+                </button>
+                <div class="dropdown-menu dropdown-menu-end">
+              <a class="dropdown-item " href="#" data-type="excel">MS-Excel</a><a class="dropdown-item " href="#" data-type="pdf">PDF</a><a class="dropdown-item " href="#" data-type="csv">CSV</a><a class="dropdown-item " href="#" data-type="xlsx">MS-Excel (OpenXML)</a><a class="dropdown-item " href="#" data-type="png">PNG</a></div></div></div>
+        <div class="float-right search btn-group">
+          <input class="form-control
+        
+        search-input" type="search" aria-label="Buscar" placeholder="Buscar" autocomplete="off">
+        </div>
+      </div>
+      
+      <div class="fixed-table-container" style="padding-bottom: 0px;">
+      <div class="fixed-table-header" style="display: none;"><table></table></div>
+      <div class="fixed-table-body">
+      <div class="fixed-table-loading table table-bordered table-striped table-responsive" style="top: 49.8px;">
+      <span class="loading-wrap">
+    <span class="loading-text">Cargando, por favor espere</span>
+    <span class="animation-wrap"><span class="animation-dot"></span></span>
+    </span>
+  
+      </div>
+      <table id="tablaMatriculaEstudiante" class="table table-bordered table-striped table-responsive" role="presentation">
+                    <!--Encabezado-->
+                <thead class="thead-dark"><tr><th data-field="Carnet"><div class="th-inner sortable both">Carnet</div><div class="fht-cell"></div></th><th data-field="Codigo"><div class="th-inner sortable both">Código materia</div><div class="fht-cell"></div></th><th data-field="Materia"><div class="th-inner sortable both">Materia</div><div class="fht-cell"></div></th><th data-field="Estado"><div class="th-inner sortable both">Código estado</div><div class="fht-cell"></div></th><th data-field="Rn"><div class="th-inner sortable both">Rn</div><div class="fht-cell"></div></th><th data-field="NumeroGrupo"><div class="th-inner sortable both">Grupo</div><div class="fht-cell"></div></th><th data-field="Sede"><div class="th-inner sortable both">Campus o centro</div><div class="fht-cell"></div></th><th data-field="Profesor"><div class="th-inner sortable both">Profesor(a)</div><div class="fht-cell"></div></th><th data-field="Periodo"><div class="th-inner sortable both">Periodo</div><div class="fht-cell"></div></th></tr></thead><tbody><tr class="no-records-found"><td colspan="9">No se encontraron resultados</td></tr></tbody></table></div>
+      <div class="fixed-table-footer"></div>
+      </div>
+      <div class="fixed-table-pagination" style="display: none;"><div class="float-left pagination-detail"><span class="pagination-info">
+      Mostrando 1 a 0 de 0 filas
+      </span><div class="page-list" style="display: none;"><div class="btn-group dropdown dropup">
+        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+        <span class="page-size">
+        10
+        </span>
+        <span class="caret"></span>
+        </button>
+        <div class="dropdown-menu"><a class="dropdown-item " href="#">10</a><a class="dropdown-item " href="#">Todas las filas</a></div></div> filas por página</div></div><div class="float-right pagination" style="display: none;"><ul class="pagination"><li class="page-item page-pre"><a class="page-link" aria-label="página anterior" href="javascript:void(0)">‹</a></li><li class="page-item page-next"><a class="page-link" aria-label="página siguiente" href="javascript:void(0)">›</a></li></ul></div></div>
+      </div><div class="clearfix"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<iframe id="hiddenFrame" src="" style="display:none; visibility:hidden;"></iframe>
+<script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/MatriculaEstudiante_v100.js"></script>
+
+        <!--Fin Cuerpo de Aplicacion-->
+    </div>
+    <!--Footer-->
+    <!--Footer-->
+<br>
+<br>
+<nav class="footer">
+    <div class="d-none d-sm-none d-md-block container" style="margin-top: 10px;">
+        <div class="footer_text">
+            <p style="display:inline">DATIC - Tecnológico de Costa Rica - v 2.2.0.4 - (s1) - © 2026</p>
+        </div>
+        <div class="logos">
+            <p class="textNavegador">Navegadores soportados:</p>
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Icono_Chrome.png" class="width_24" alt="Google Chrome">
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Icono_Firefox.png" class="width_24" alt="Mozilla Firefox">
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/icons8-microsoft-edge-24.png" class="width_17" alt="Microsoft Edge">
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Icono_Safari.png" class="width_17" alt="Safari">
+        </div>
+    </div>
+    <div class="d-block d-sm-block d-md-none">
+        <p style="display:inline">DATIC - Tecnológico de Costa Rica - © 2026</p>
+        <br>
+        <p style="display:inline">v 2.2.0.4 - (s1)</p>
+    </div>
+
+    <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/anim_tec.gif" style="visibility:hidden;" width="0" height="0">
+</nav>
+<!--Fin Footer-->
+    <!--Fin Footer-->
+    <!--Popups-->
+    <!--Modal Éxito-->
+
+<div id="popExito" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de información de éxito" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header popupmodal">
+                <h4 class="modal-title">Éxito</h4>
+                
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+            </div>
+            <div class="modal-body mb-4 overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!--Modal Validación-->
+
+<div id="popValidacion" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de mensajes" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header popupmodalAviso">
+                <h4 class="modal-title">Aviso</h4>
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+                
+            </div>
+            <div class="modal-body overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Confirmación -->
+
+<div id="popConfirmacion" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de confirmación" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <div class="modal-content">
+            <div class="modal-header popupmodalConfirmacion">
+                <h4 class="modal-title" id="modalTitulo">Confirmación</h4>
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+                
+            </div>
+            <div class="modal-body mb-4 overflow-y-auto">
+                <p class="AccionModalTutoria"></p>
+                <p class="popMensaje">Se eliminará elemento seleccionado. ¿Desea continuar?</p>
+            </div>            
+            <div class="modal-footer">
+                
+                <button id="btnConfirmar" type="button" class="btn btn-primary btn-primary-TEC" onclick="BorrarTutoriaConfirmado()">Sí</button>
+                <button id="btnNegar" type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">No</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Modal Fallido-->
+<div id="popFallo" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de error" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <div class="modal-content">
+            <div class="modal-header popupmodalFallido">
+                <h4 class="modal-title">Aviso</h4>
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+            </div>
+            <div class="modal-body mb-4 overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!--<div id="popFallo" class="modal fade modal_over" role="dialog">
+    <div class="modal-dialog">-->
+<!-- Modal content-->
+<!--<div class="modal-content">
+            <div class="modal-header popupmodalFallido">
+                <h4 class="modal-title">Aviso</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>-->
+
+<!--Modal Warning-->
+
+<div id="popWarning" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de advertencia" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header popupmodalAviso">
+                <h4 class="modal-title">Aviso</h4>
+                
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+            </div>
+            <div class="modal-body overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!--Créditos-->
+<div id="popCreditos" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content text-center modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-header popupmodalBlue text-center">
+                
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+                <!-- Logo TEC -->
+                <a class="img-responsive" href="#">
+                    <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/logotec_blanco.png" alt="">
+                </a>
+                <!-- Fin Logo TEC -->
+            </div>
+            <div class="modal-body overflow-y-auto">
+                <p class="popMensaje"><b>Créditos:</b></p><br>
+                <p class="popMensaje"><b>Coordinación:</b> Natalia Morales Madríz</p>
+                <p class="popMensaje"><b>Gestión y Desarrollo:</b> USER</p>
+
+            </div>
+        </div>
+    </div>
+</div>
+    <!--Fin Popus-->
+    <script src="../../../mock-api.js"></script>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Mensajes.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/loadingoverlay.min.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Comunes_v100.js"></script>
+
+    
+
+    <script type="text/javascript">
+    //Versión Desarrollo
+    var rootDir = "";
+    //var rootDirImage = "../";
+    //Versión Producción
+    //var rootDir = "/TutoriasDOPEstudiantes/";
+    var rootDirImage = "/";
+
+    </script>
+
+
+
+
+</body></html>

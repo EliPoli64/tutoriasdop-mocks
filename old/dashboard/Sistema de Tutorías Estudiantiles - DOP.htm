@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html style="" class=" js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths"><link type="text/css" id="dark-mode" rel="stylesheet" href=""><style type="text/css" id="dark-mode-custom-style"></style><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Tutorías Estudiantiles - DOP</title>
+
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/css.css" rel="stylesheet">
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/jquery"></script>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/modernizr"></script>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/bootstrap"></script>
+
+    <style></style>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/jquery.unobtrusive-ajax.min.js"></script>
+    
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/jquery-ui-1.14.1.min.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/bootstrap.bundle.min.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/choices.min.js"></script>
+
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/icons.css" rel="stylesheet">
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/bootstrap.css" rel="stylesheet">
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/choices.min.css" rel="stylesheet">
+    <link href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/site.css" rel="stylesheet">
+</head>
+<body>
+    <!--<div id="main" class="container body-content">-->
+    <!--Navegacion-->
+    <nav id="navHeader" class="navbar-expand-lg bg-body-tertiary">
+    <div class="Cabeceraheader">
+        <div class="container-fluid">
+            <!-- Logo TEC -->
+            <div class="PosicionImgHeaderInterno">
+                <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/logotec_blanco.png" alt="">
+            </div>
+
+            <div class="PosicionMenu">
+                <div class="navbar">
+                    <button style="margin-top:5px;background-color:white;margin-right:10px" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <button class="btn dropdown-toggle d-lg-none" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="margin-top: 0.5em; border: none">
+                        <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png" class="ImagenUsuario">
+                    </button>
+                    <ul class="dropdown-menu" id="CerrarSesionToggle" style="z-index: 1001;">
+                        <li align="center" class="well">
+                            <a class="dropdown-item" id="aPerfil" href="#"><img class="img-responsive" style="padding:2%;" src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png"></a>
+                            <label class="NombreUsuario text-break">e.ramirez.3@estudiantec.cr</label>
+                            <a href="javascript:void(0)" class="btn btn-sm btn-default btn_Perfil" onclick="event.preventDefault();"><span class="glyphicon glyphicon-log-out"></span> Cerrar sesión</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="navbar-nav navbar-right" role="navigation">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent" style="position: relative; z-index: 1000">
+                        <!-- Menu Up -->
+<ul class="nav navbar-nav"><li class="menu-item dropdown"><a href="../seguimiento/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm" role="button" aria-expanded="false">Seguimiento</a></li><li class="menu-item dropdown"><a href="#" class="" data-bs-toggle="dropdown" role="button" aria-expanded="false">Consultas</a><ul class="dropdown-menu" role="menu"><li class="" id="limenu-01"><a href="../reportes/cantidad/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm">Cantidad tutorías</a></li><li class="" id="limenu-01"><a href="../reportes/detalle/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm">Detalle tutoría</a></li><li class="" id="limenu-01"><a href="../reportes/estudiante/Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm">Matrícula estudiante</a></li></ul></li></ul>
+                    </div>
+                    <div class="dropdown">
+                        <button class="btn dropdown-toggle d-none d-lg-block" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="margin-top: -0.20em; border: none">
+                            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png" class="ImagenUsuario">
+                        </button>
+                        <ul class="dropdown-menu" id="CerrarSesion">
+                            <li align="center" class="well">
+                                <a class="dropdown-item" id="aPerfil" href="#"><img class="img-responsive" style="padding:2%;" src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/perfil.png"></a>
+                                <label class="NombreUsuario text-break">e.ramirez.3@estudiantec.cr</label>
+                                <a href="javascript:void(0)" class="btn btn-sm btn-default btn_Perfil" onclick="event.preventDefault();"><span class="glyphicon glyphicon-log-out"></span> Cerrar sesión</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="CabeceraSistema">
+        
+        <a href="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP.htm" style="text-decoration: none; margin-top: 10px; color: #005085; font-weight: bold; font-size: 20px; margin-left: -5%;"> Sistema de Tutorías Estudiantiles - DOP</a>
+    </div>
+    <!-- Fin container de navegación -->
+</nav>
+    <!-- Fin Navegacion-->
+    <div id="main" class="container body-content">
+        <!--Cuerpo de Aplicacion-->
+        
+
+
+
+<div class="text-center">
+    
+    <div>
+
+    </div>
+
+    
+</div>
+<script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Home_v100.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+
+
+        <!--Fin Cuerpo de Aplicacion-->
+    </div>
+    <!--Footer-->
+    <!--Footer-->
+<br>
+<br>
+<nav class="footer">
+    <div class="d-none d-sm-none d-md-block container" style="margin-top: 10px;">
+        <div class="footer_text">
+            <p style="display:inline">DATIC - Tecnológico de Costa Rica - v 2.2.0.4 - (s1) - © 2026</p>
+        </div>
+        <div class="logos">
+            <p class="textNavegador">Navegadores soportados:</p>
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Icono_Chrome.png" class="width_24" alt="Google Chrome">
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Icono_Firefox.png" class="width_24" alt="Mozilla Firefox">
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/icons8-microsoft-edge-24.png" class="width_17" alt="Microsoft Edge">
+            <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Icono_Safari.png" class="width_17" alt="Safari">
+        </div>
+    </div>
+    <div class="d-block d-sm-block d-md-none">
+        <p style="display:inline">DATIC - Tecnológico de Costa Rica - © 2026</p>
+        <br>
+        <p style="display:inline">v 2.2.0.4 - (s1)</p>
+    </div>
+
+    <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/anim_tec.gif" style="visibility:hidden;" width="0" height="0">
+</nav>
+<!--Fin Footer-->
+    <!--Fin Footer-->
+    <!--Popups-->
+    <!--Modal Éxito-->
+
+<div id="popExito" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de información de éxito" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header popupmodal">
+                <h4 class="modal-title">Éxito</h4>
+                
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+            </div>
+            <div class="modal-body mb-4 overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!--Modal Validación-->
+
+<div id="popValidacion" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de mensajes" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header popupmodalAviso">
+                <h4 class="modal-title">Aviso</h4>
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+                
+            </div>
+            <div class="modal-body overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Confirmación -->
+
+<div id="popConfirmacion" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de confirmación" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <div class="modal-content">
+            <div class="modal-header popupmodalConfirmacion">
+                <h4 class="modal-title" id="modalTitulo">Confirmación</h4>
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+                
+            </div>
+            <div class="modal-body mb-4 overflow-y-auto">
+                <p class="AccionModalTutoria"></p>
+                <p class="popMensaje">Se eliminará elemento seleccionado. ¿Desea continuar?</p>
+            </div>            
+            <div class="modal-footer">
+                
+                <button id="btnConfirmar" type="button" class="btn btn-primary btn-primary-TEC" onclick="BorrarTutoriaConfirmado()">Sí</button>
+                <button id="btnNegar" type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">No</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Modal Fallido-->
+<div id="popFallo" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de error" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <div class="modal-content">
+            <div class="modal-header popupmodalFallido">
+                <h4 class="modal-title">Aviso</h4>
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+            </div>
+            <div class="modal-body mb-4 overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!--<div id="popFallo" class="modal fade modal_over" role="dialog">
+    <div class="modal-dialog">-->
+<!-- Modal content-->
+<!--<div class="modal-content">
+            <div class="modal-header popupmodalFallido">
+                <h4 class="modal-title">Aviso</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>-->
+
+<!--Modal Warning-->
+
+<div id="popWarning" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ventana de advertencia" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable w-50">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header popupmodalAviso">
+                <h4 class="modal-title">Aviso</h4>
+                
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+            </div>
+            <div class="modal-body overflow-y-auto">
+                <p class="popMensaje"></p>
+            </div>
+            <div class="modal-footer">
+                
+                <button type="button" class="btn btn-primary btn-primary-TEC" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!--Créditos-->
+<div id="popCreditos" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content text-center modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-header popupmodalBlue text-center">
+                
+                <button type="button" class="btn-close" onclick="LimpiarFocus(); $(this).closest('.modal').modal('hide');" aria-label="Close"></button>
+                <!-- Logo TEC -->
+                <a class="img-responsive" href="#">
+                    <img src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/logotec_blanco.png" alt="">
+                </a>
+                <!-- Fin Logo TEC -->
+            </div>
+            <div class="modal-body overflow-y-auto">
+                <p class="popMensaje"><b>Créditos:</b></p><br>
+                <p class="popMensaje"><b>Coordinación:</b> Natalia Morales Madríz</p>
+                <p class="popMensaje"><b>Gestión y Desarrollo:</b> USER</p>
+
+            </div>
+        </div>
+    </div>
+</div>
+    <!--Fin Popus-->
+    <script src="../../mock-api.js"></script>
+
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Mensajes.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/loadingoverlay.min.js"></script>
+    <script src="Sistema%20de%20Tutor%C3%ADas%20Estudiantiles%20-%20DOP_files/Comunes_v100.js"></script>
+
+    
+
+    <script type="text/javascript">
+    //Versión Desarrollo
+    var rootDir = "";
+    //var rootDirImage = "../";
+    //Versión Producción
+    //var rootDir = "/TutoriasDOPEstudiantes/";
+    var rootDirImage = "/";
+
+    </script>
+
+
+
+
+</body></html>
